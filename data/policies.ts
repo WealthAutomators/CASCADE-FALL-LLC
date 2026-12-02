@@ -1,6 +1,5 @@
 import { company } from "./company";
 
-const addressLine = `${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}`;
 
 export const faqItems = [
   {
@@ -202,7 +201,7 @@ export const privacyPolicy = {
     },
     {
       title: "Contact",
-      content: `For privacy-related inquiries, email ${company.email} or write to: ${company.name}, ${addressLine}.`,
+      content: `For privacy-related inquiries, email ${company.email}.`,
     },
   ],
 };

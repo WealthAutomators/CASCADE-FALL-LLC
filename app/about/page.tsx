@@ -44,7 +44,7 @@ export default function AboutPage() {
             { title: "Outdoor + home", desc: "Trail tools and living-room pieces in the same catalog, on purpose." },
             { title: "Everyday utility", desc: "Objects chosen because they work, not because they shout." },
             { title: "Quiet design", desc: "Restrained forms, natural tones, and materials you can live with." },
-            { title: "Straightforward care", desc: "30-day returns and email support from Bothell, Washington." },
+            { title: "Straightforward care", desc: "30-day returns and responsive email support." },
           ].map(({ title, desc }) => (
             <div key={title} className="bg-card p-6 md:p-8">
               <h3 className="font-display text-xl">{title}</h3>
