@@ -3,8 +3,6 @@
 Contemporary Pacific Northwest lifestyle retail — home, outdoor, travel, and everyday utility.
 
 CASCADE FALL LLC
-17319 39TH DRIVE SE
-BOTHELL, WA 98012
 cascadefallllc@gmail.com
 
 ## Tech Stack
